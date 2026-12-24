@@ -1,0 +1,82 @@
+[
+  {
+    "domain": "abcd",
+    "action": "initiate_refund",
+    "stale_dependency": [
+      "and",
+      [
+        [
+          "single",
+          "validated_purchase",
+          {
+            "order_id": "order_id"
+          }
+        ],
+        [
+          "single",
+          "not refund_initiated",
+          {
+            "order_id": "order_id"
+          }
+        ],
+        [
+          "single",
+          "is_valid_refund_method",
+          {
+            "refund_method": "refund_method"
+          }
+        ],
+        [
+          "single",
+          "all_items_within_policy_window",
+          {
+            "order_id": "order_id",
+            "items": "items",
+            "policy_type": "value \"refund\""
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "domain": "bank",
+    "action": "pay_bill_with_credit_card",
+    "stale_dependency": [
+      "and",
+      [
+        [
+          "single",
+          "internal_check_username_exist",
+          {
+            "username": "username"
+          }
+        ],
+        [
+          "single",
+          "internal_check_credit_card_exist",
+          {
+            "username": "username",
+            "card_number": "card_number"
+          }
+        ],
+        [
+          "single",
+          "logged_in_user",
+          {
+            "username": "username"
+          }
+        ],
+        [
+          "single",
+          "not_over_credit_limit",
+          {
+            "username": "username",
+            "card_number": "card_number",
+            "amount": "amount",
+            "unit": "unit"
+          }
+        ]
+      ]
+    ]
+  }
+]

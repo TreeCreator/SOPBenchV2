@@ -1,0 +1,70 @@
+# directories
+__pycache__/
+__deprecated__/
+.vscode/
+plotting/
+processing/
+keys/
+metadata/
+dev/
+diagnostics/
+logs/
+metrics/
+.pytest_cache/
+.worktrees/
+/.runtime/
+*.egg-info/
+
+# files
+*.pyc
+.DS_Store
+.env
+*_task.py
+sync.sh
+cost.txt
+.runs.lock
+
+# customized items
+AGENTS.md
+
+# keys
+swarm/.env
+
+# ignore small model files
+*3b*.json
+*7b*.json
+*8b*.json
+*14b*.json
+*32b*.json
+
+# Local development and release exclusions
+.venv/
+.env.*
+logins/
+credentials/
+credentials.json
+*.pem
+*.key
+*.lock
+/paper/
+/data_*/
+/data/manual/
+/data/**/*_dev.json
+/docs/public_github_notes.md
+/docs/backlog.md
+/docs/notes.md
+/README_DRAFT.md
+/data/reproduced_eval/
+
+# Downloaded and generated runs stay local.
+/data/gen/*
+/data/sim/*
+/data/eval/*
+!/data/gen/.gitkeep
+!/data/sim/.gitkeep
+!/data/eval/.gitkeep
+/data/eval_all/*
+!/data/eval_all/adversarial_True_eval.json
+!/data/eval_all/conversation_types_True_eval.json
+!/data/eval_all/full_vs_oracle_True_eval.json
+!/data/eval_all/main_result_True_eval.json

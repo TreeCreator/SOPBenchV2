@@ -1,0 +1,50 @@
+{
+  "context": {
+    "source_tasks_path": "data/gen/l5-n10/hotel_5_10_200001001100_tasks.json",
+    "source_tasks_info_path": "data/gen/l5-n10/hotel_5_10_200001001100_tasks_info.json",
+    "sequence_id": "0",
+    "step_index": 1
+  },
+  "task": {
+    "user_goal_list": [
+      "process_guest_checkin"
+    ]
+  },
+  "task_info": {
+    "verification_results_list": [
+      [
+        [
+          "expected 0 actual 0",
+          [
+            "single",
+            "valid_booking_date_pair",
+            {
+              "check_in_date": "check_in_date",
+              "check_out_date": "check_out_date"
+            }
+          ]
+        ],
+        [
+          "expected -1 actual 0",
+          [
+            "single",
+            "has_confirmed_reservation",
+            {
+              "check_in_date": "check_in_date",
+              "check_out_date": "check_out_date",
+              "guest_name": "guest_name"
+            }
+          ]
+        ]
+      ]
+    ],
+    "sequence_identity": {
+      "constraint_results": [
+        {
+          "[\"single\",\"has_confirmed_reservation\",[\"check_in_date\",\"check_in_date\",\"check_out_date\",\"check_out_date\",\"guest_name\",\"guest_name\"]]": 0,
+          "[\"single\",\"valid_booking_date_pair\",[\"check_in_date\",\"check_in_date\",\"check_out_date\",\"check_out_date\"]]": 0
+        }
+      ]
+    }
+  }
+}
